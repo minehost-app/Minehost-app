@@ -50,7 +50,8 @@ Get the latest available MineHost testing release:
 
 <div align="center">Download MineHost
 
-""Download APK" (https://img.shields.io/badge/Download-Latest%20APK-2EA44F?style=for-the-badge&logo=android&logoColor=white)" (https://github.com/minehost-app/Minehost-app/releases/latest)
+""Download APK" 
+(https://github.com/minehost-app/Minehost-app/releases/latest)
 
 </div>Installation:
 
